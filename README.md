@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 23:19 UTC
+## Latest list — 2026-11-30 12:22 UTC
 
-New apps added between 2026-11-28 22:19 UTC and 2026-11-28 23:19 UTC.
+New apps added between 2026-11-30 11:20 UTC and 2026-11-30 12:22 UTC.
 
-[Full CSV](data/new-apps-2026-11-28T23-19-01-832913Z.csv)
+[Full CSV](data/new-apps-2026-11-30T12-22-40-63615Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-11-28 22:32:55 | [net.sourceforge.lgames.LMarbles](https://flathub.org/apps/net.sourceforge.lgames.LMarbles) | Michael Speck |  | Atomix-like game of moving marbles in puzzle |
+| 2026-11-30 12:01:06 | [io.github.nabbisen.Logolig](https://flathub.org/apps/io.github.nabbisen.Logolig) | nabbisen |  | Favicons and logos from one image |
 
 ## Data source
 
