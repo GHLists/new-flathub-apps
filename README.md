@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 12:22 UTC
+## Latest list — 2026-12-05 21:19 UTC
 
-New apps added between 2026-11-30 11:20 UTC and 2026-11-30 12:22 UTC.
+New apps added between 2026-12-05 20:19 UTC and 2026-12-05 21:19 UTC.
 
-[Full CSV](data/new-apps-2026-11-30T12-22-40-63615Z.csv)
+[Full CSV](data/new-apps-2026-12-05T21-19-52-225395Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-11-30 12:01:06 | [io.github.nabbisen.Logolig](https://flathub.org/apps/io.github.nabbisen.Logolig) | nabbisen |  | Favicons and logos from one image |
+| 2026-12-05 20:46:40 | [org.kde.chessament](https://flathub.org/apps/org.kde.chessament) | The KDE Community |  | Chess tournament manager |
 
 ## Data source
 
