@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 21:19 UTC
+## Latest list — 2026-12-07 14:18 UTC
 
-New apps added between 2026-12-05 20:19 UTC and 2026-12-05 21:19 UTC.
+New apps added between 2026-12-07 13:22 UTC and 2026-12-07 14:18 UTC.
 
-[Full CSV](data/new-apps-2026-12-05T21-19-52-225395Z.csv)
+[Full CSV](data/new-apps-2026-12-07T14-18-36-284505Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-05 20:46:40 | [org.kde.chessament](https://flathub.org/apps/org.kde.chessament) | The KDE Community |  | Chess tournament manager |
+| 2026-12-07 13:58:39 | [com.codedead.deadhash](https://flathub.org/apps/com.codedead.deadhash) | CodeDead |  | Calculate and verify file and text hashes and checksums |
 
 ## Data source
 
