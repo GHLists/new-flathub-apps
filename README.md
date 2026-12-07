@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 14:18 UTC
+## Latest list — 2026-12-07 15:21 UTC
 
-New apps added between 2026-12-07 13:22 UTC and 2026-12-07 14:18 UTC.
+New apps added between 2026-12-07 14:18 UTC and 2026-12-07 15:21 UTC.
 
-[Full CSV](data/new-apps-2026-12-07T14-18-36-284505Z.csv)
+[Full CSV](data/new-apps-2026-12-07T15-21-45-675519Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-07 13:58:39 | [com.codedead.deadhash](https://flathub.org/apps/com.codedead.deadhash) | CodeDead |  | Calculate and verify file and text hashes and checksums |
+| 2026-12-07 15:04:01 | [io.github.OrangeDrangon.android-messages-desktop](https://flathub.org/apps/io.github.OrangeDrangon.android-messages-desktop) | OrangeDrangon |  | Send and receive SMS and RCS messages from your desktop |
 
 ## Data source
 
