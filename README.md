@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 15:21 UTC
+## Latest list — 2026-12-08 09:21 UTC
 
-New apps added between 2026-12-07 14:18 UTC and 2026-12-07 15:21 UTC.
+New apps added between 2026-12-08 08:20 UTC and 2026-12-08 09:21 UTC.
 
-[Full CSV](data/new-apps-2026-12-07T15-21-45-675519Z.csv)
+[Full CSV](data/new-apps-2026-12-08T09-21-08-642897Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-07 15:04:01 | [io.github.OrangeDrangon.android-messages-desktop](https://flathub.org/apps/io.github.OrangeDrangon.android-messages-desktop) | OrangeDrangon |  | Send and receive SMS and RCS messages from your desktop |
+| 2026-12-08 08:57:00 | [io.github.lanmessenger.lmc](https://flathub.org/apps/io.github.lanmessenger.lmc) | LAN Messenger |  | Send and receive instant messages over a local network |
 
 ## Data source
 
