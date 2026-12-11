@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 09:21 UTC
+## Latest list — 2026-12-11 02:19 UTC
 
-New apps added between 2026-12-08 08:20 UTC and 2026-12-08 09:21 UTC.
+New apps added between 2026-12-11 01:18 UTC and 2026-12-11 02:19 UTC.
 
-[Full CSV](data/new-apps-2026-12-08T09-21-08-642897Z.csv)
+[Full CSV](data/new-apps-2026-12-11T02-19-32-198012Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-08 08:57:00 | [io.github.lanmessenger.lmc](https://flathub.org/apps/io.github.lanmessenger.lmc) | LAN Messenger |  | Send and receive instant messages over a local network |
+| 2026-12-11 01:45:02 | [me.anirudhsevugan.SimpliPlay](https://flathub.org/apps/me.anirudhsevugan.SimpliPlay) | Anirudh S |  | Simple FOSS media player |
 
 ## Data source
 
