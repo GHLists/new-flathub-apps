@@ -8,15 +8,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 13:21 UTC
+## Latest list — 2026-12-12 15:20 UTC
 
-New apps added between 2026-12-11 12:20 UTC and 2026-12-11 13:21 UTC.
+New apps added between 2026-12-12 14:19 UTC and 2026-12-12 15:20 UTC.
 
-[Full CSV](data/new-apps-2026-12-11T13-21-00-979733Z.csv)
+[Full CSV](data/new-apps-2026-12-12T15-20-25-38024Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-11 12:59:27 | [app.rewamp.Rewamp](https://flathub.org/apps/app.rewamp.Rewamp) | yoyofr |  | Chiptune, tracker and console music player |
+| 2026-12-12 14:37:57 | [de.gruetze_software.VideoScrap2000](https://flathub.org/apps/de.gruetze_software.VideoScrap2000) | Grütze-Software |  | Library manager for movies and shows |
+| 2026-12-12 14:42:17 | [org.gnome.gitlab.msduman.MeshMC](https://flathub.org/apps/org.gnome.gitlab.msduman.MeshMC) | The Project Tick and MeshMC Contributors |  | Manage and play Minecraft instances |
 
 ## Data source
 
