@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 12:18 UTC
+## Latest list — 2026-12-18 13:23 UTC
 
-New apps added between 2026-12-18 11:18 UTC and 2026-12-18 12:18 UTC.
+New apps added between 2026-12-18 12:18 UTC and 2026-12-18 13:23 UTC.
 
-[Full CSV](data/new-apps-2026-12-18T12-18-49-700382Z.csv)
+[Full CSV](data/new-apps-2026-12-18T13-23-05-036522Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-18 11:30:44 | [com._2ksbox._2ksbox](https://flathub.org/apps/com._2ksbox._2ksbox) | Roboport Tecnologia |  | Run Windows 98, XP and DOS machines |
+| 2026-12-18 12:23:02 | [de.atomlogik.MitchellGravitySet](https://flathub.org/apps/de.atomlogik.MitchellGravitySet) | Fred Mitchell |  | Explore a 3D fractal of Newtonian gravity |
 
 ## Data source
 
