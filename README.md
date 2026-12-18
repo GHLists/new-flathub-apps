@@ -8,20 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 11:18 UTC
+## Latest list — 2026-12-18 12:18 UTC
 
-New apps added between 2026-12-18 10:22 UTC and 2026-12-18 11:18 UTC.
+New apps added between 2026-12-18 11:18 UTC and 2026-12-18 12:18 UTC.
 
-[Full CSV](data/new-apps-2026-12-18T11-18-49-221752Z.csv)
+[Full CSV](data/new-apps-2026-12-18T12-18-49-700382Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-18 10:39:45 | [io.github.N3kosempai.klia-transcribe](https://flathub.org/apps/io.github.N3kosempai.klia-transcribe) | N3koSempai |  | Local call transcription with diarization and AI summarization |
-| 2026-12-18 10:40:39 | [com.gtask_for_desktop.GTaskForDesktop](https://flathub.org/apps/com.gtask_for_desktop.GTaskForDesktop) | GTask for Desktop |  | Desktop application for Google Tasks |
-| 2026-12-18 10:40:56 | [gg.gleem.Crossfade](https://flathub.org/apps/gg.gleem.Crossfade) | Anikeen |  | Multi-mix audio mixer for streaming |
-| 2026-12-18 10:41:09 | [io.github.gessendarien.petra-clipboard](https://flathub.org/apps/io.github.gessendarien.petra-clipboard) | Gessén Darién |  | A different clipboard for Linux |
-| 2026-12-18 10:42:12 | [io.onlykey.OnlyKey-App](https://flathub.org/apps/io.onlykey.OnlyKey-App) | CryptoTrust |  | Set up and configure your OnlyKey |
-| 2026-12-18 10:42:58 | [net.blumia.pineapple-notepad](https://flathub.org/apps/net.blumia.pineapple-notepad) | Gary (BLumia) Wang |  | Scintilla-based Cross-platform Text Editor |
+| 2026-12-18 11:30:44 | [com._2ksbox._2ksbox](https://flathub.org/apps/com._2ksbox._2ksbox) | Roboport Tecnologia |  | Run Windows 98, XP and DOS machines |
 
 ## Data source
 
