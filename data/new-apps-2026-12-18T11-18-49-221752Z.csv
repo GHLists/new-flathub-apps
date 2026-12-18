@@ -1,0 +1,7 @@
+added_at,app_id,name,developer,license,verified,installs_last_month,favorites,summary
+2026-12-18T10:39:45Z,io.github.N3kosempai.klia-transcribe,klia transcription,N3koSempai,LicenseRef-proprietary=https://github.com/N3koSempai/klia-transcribe/blob/main/LICENSE_EULA.md,false,,,Local call transcription with diarization and AI summarization
+2026-12-18T10:40:39Z,com.gtask_for_desktop.GTaskForDesktop,GTask for Desktop,GTask for Desktop,LicenseRef-proprietary=https://gtask-for-desktop.com/flathub-license.txt,false,,,Desktop application for Google Tasks
+2026-12-18T10:40:56Z,gg.gleem.Crossfade,Gleem Crossfade,Anikeen,Apache-2.0,false,,,Multi-mix audio mixer for streaming
+2026-12-18T10:41:09Z,io.github.gessendarien.petra-clipboard,Petra,Gessén Darién,GPL-3.0-or-later,false,,,A different clipboard for Linux
+2026-12-18T10:42:12Z,io.onlykey.OnlyKey-App,OnlyKey App,CryptoTrust,Apache-2.0,false,,,Set up and configure your OnlyKey
+2026-12-18T10:42:58Z,net.blumia.pineapple-notepad,Pineapple Notepad,Gary (BLumia) Wang,GPL-3.0,false,,,Scintilla-based Cross-platform Text Editor
