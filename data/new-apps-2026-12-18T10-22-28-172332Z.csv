@@ -1,0 +1,10 @@
+added_at,app_id,name,developer,license,verified,installs_last_month,favorites,summary
+2026-12-18T09:27:00Z,com.geekbench.Geekbench7,Geekbench 7,Primate Labs Inc.,LicenseRef-proprietary=https://www.primatelabs.com/legal/terms-of-use.html,false,,,Complete system benchmark
+2026-12-18T09:28:28Z,io.github.voidworks_interactive.DronefallGame,Dronefall,VoidWorks Interactive,MIT,false,,,First-person shooter action game
+2026-12-18T09:29:21Z,email.talanoa.Talanoa,Talanoa,Ekoha,LicenseRef-proprietary=https://talanoa.email/terms,false,,,"Email, organized by sender"
+2026-12-18T09:33:31Z,io.github.sopaco.CLV3000-Plus,CLV3000 Plus,Sopaco,MIT,false,,,Clean up leftover caches
+2026-12-18T09:35:08Z,org.tabos.stamp,Stamp,Jan-Michael Brummer,GPL-3.0-or-later,true,,,Mails and more
+2026-12-18T09:37:13Z,re.fossplant.hammerfest,The Caverns of Hammerfest,Motion-Twin | Launcher by Marin M. (Fossplant.re),CC-BY-NC-SA-4.0,true,,,Free and entertaining platform game
+2026-12-18T09:40:14Z,io.github.marcopcabrera.HiFiDvdMaker,HiFi DVD Maker,Marco P. Cabrera,GPL-3.0-or-later,false,,,Create high-fidelity audio DVDs from your music collection
+2026-12-18T09:40:30Z,io.github.yesser_studios.BDGM,BDGM Player,Yesser Studios,MIT,false,,,Play BDGM discs and images
+2026-12-18T09:47:10Z,io.github.Lambdasz.Aerial-Analytics-Platform,Aerial Analytics Platform,Lambdasz,GPL-3.0-or-later,false,,,An linux app to analyze photos from drones
