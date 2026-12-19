@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 13:23 UTC
+## Latest list — 2026-12-19 04:18 UTC
 
-New apps added between 2026-12-18 12:18 UTC and 2026-12-18 13:23 UTC.
+New apps added between 2026-12-19 03:19 UTC and 2026-12-19 04:18 UTC.
 
-[Full CSV](data/new-apps-2026-12-18T13-23-05-036522Z.csv)
+[Full CSV](data/new-apps-2026-12-19T04-18-45-028272Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-18 12:23:02 | [de.atomlogik.MitchellGravitySet](https://flathub.org/apps/de.atomlogik.MitchellGravitySet) | Fred Mitchell |  | Explore a 3D fractal of Newtonian gravity |
+| 2026-12-19 03:53:32 | [io.github.ychsue.nonblockinglife](https://flathub.org/apps/io.github.ychsue.nonblockinglife) | Young-Chung Hsue / YesCirculation Solut… |  | During tasks, a countdown timer helps you stay focused. In a task? Keep focusing |
 
 ## Data source
 
