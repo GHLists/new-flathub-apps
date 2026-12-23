@@ -8,15 +8,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 06:20 UTC
+## Latest list — 2026-12-23 11:18 UTC
 
-New apps added between 2026-12-20 05:19 UTC and 2026-12-20 06:20 UTC.
+New apps added between 2026-12-23 10:18 UTC and 2026-12-23 11:18 UTC.
 
-[Full CSV](data/new-apps-2026-12-20T06-20-00-323224Z.csv)
+[Full CSV](data/new-apps-2026-12-23T11-18-45-464486Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-20 05:36:16 | [com.narroria.Narroria](https://flathub.org/apps/com.narroria.Narroria) | Narroria |  | Local-first Integrated Writing Environment for novelists and authors |
+| 2026-12-23 10:25:23 | [app.irori.Irori](https://flathub.org/apps/app.irori.Irori) | Irori developers |  | Every game you own, around one fire |
+| 2026-12-23 10:59:10 | [com.deepseek.harness](https://flathub.org/apps/com.deepseek.harness) | DeepSeek AI |  | Everything is a plugin |
 
 ## Data source
 
