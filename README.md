@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 12:19 UTC
+## Latest list — 2026-12-29 11:21 UTC
 
-New apps added between 2026-12-26 11:20 UTC and 2026-12-26 12:19 UTC.
+New apps added between 2026-12-29 10:20 UTC and 2026-12-29 11:21 UTC.
 
-[Full CSV](data/new-apps-2026-12-26T12-19-22-10896Z.csv)
+[Full CSV](data/new-apps-2026-12-29T11-21-16-37746Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-26 11:29:13 | [app.felrax.Felrax](https://flathub.org/apps/app.felrax.Felrax) | Felrax contributors |  | Field mapping and team coordination |
+| 2026-12-29 10:39:52 | [io.github.mparry96.PicPad-Avalonia](https://flathub.org/apps/io.github.mparry96.PicPad-Avalonia) | mparry96 |  | Capture, organize, and annotate screenshots |
 
 ## Data source
 
