@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:21 UTC
+## Latest list — 2026-12-30 16:20 UTC
 
-New apps added between 2026-12-29 10:20 UTC and 2026-12-29 11:21 UTC.
+New apps added between 2026-12-30 15:18 UTC and 2026-12-30 16:20 UTC.
 
-[Full CSV](data/new-apps-2026-12-29T11-21-16-37746Z.csv)
+[Full CSV](data/new-apps-2026-12-30T16-20-20-788047Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-29 10:39:52 | [io.github.mparry96.PicPad-Avalonia](https://flathub.org/apps/io.github.mparry96.PicPad-Avalonia) | mparry96 |  | Capture, organize, and annotate screenshots |
+| 2026-12-30 15:54:22 | [io.github.fovty.HushMic](https://flathub.org/apps/io.github.fovty.HushMic) | Fovty |  | Remove noise from your microphone |
 
 ## Data source
 
