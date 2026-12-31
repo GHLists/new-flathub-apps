@@ -8,16 +8,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 13:22 UTC
+## Latest list — 2026-12-31 15:20 UTC
 
-New apps added between 2026-12-31 12:19 UTC and 2026-12-31 13:22 UTC.
+New apps added between 2026-12-31 14:18 UTC and 2026-12-31 15:20 UTC.
 
-[Full CSV](data/new-apps-2026-12-31T13-22-20-61504Z.csv)
+[Full CSV](data/new-apps-2026-12-31T15-20-06-201646Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-31 12:49:09 | [com.gesturedevelop.belotecontree](https://flathub.org/apps/com.gesturedevelop.belotecontree) | gesturedevelop |  | Real-time online multiplayer Belote Contrée card game. |
-| 2026-12-31 12:55:18 | [io.github.ali3nated0.RateMe](https://flathub.org/apps/io.github.ali3nated0.RateMe) | ALi3naTEd0 |  | Rate your favorite albums, song by song |
+| 2026-12-31 15:05:29 | [com.hihusky.wavora](https://flathub.org/apps/com.hihusky.wavora) | Wavora contributors |  | An immersive local music player |
+| 2026-12-31 15:07:43 | [com.coccoc.Browser](https://flathub.org/apps/com.coccoc.Browser) | Cốc Cốc Authors |  | The web browser from Cốc Cốc |
 
 ## Data source
 
