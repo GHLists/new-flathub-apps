@@ -8,16 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 15:20 UTC
+## Latest list — 2026-12-31 21:22 UTC
 
-New apps added between 2026-12-31 14:18 UTC and 2026-12-31 15:20 UTC.
+New apps added between 2026-12-31 20:19 UTC and 2026-12-31 21:22 UTC.
 
-[Full CSV](data/new-apps-2026-12-31T15-20-06-201646Z.csv)
+[Full CSV](data/new-apps-2026-12-31T21-22-44-999656Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2026-12-31 15:05:29 | [com.hihusky.wavora](https://flathub.org/apps/com.hihusky.wavora) | Wavora contributors |  | An immersive local music player |
-| 2026-12-31 15:07:43 | [com.coccoc.Browser](https://flathub.org/apps/com.coccoc.Browser) | Cốc Cốc Authors |  | The web browser from Cốc Cốc |
+| 2026-12-31 20:33:46 | [com.ktechpit.olivia](https://flathub.org/apps/com.ktechpit.olivia) | Keshav Bhatt |  | Play music, online and your own |
 
 ## Data source
 
