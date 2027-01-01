@@ -8,15 +8,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 11:19 UTC
+## Latest list — 2027-01-01 15:18 UTC
 
-New apps added between 2027-01-01 10:18 UTC and 2027-01-01 11:19 UTC.
+New apps added between 2027-01-01 14:19 UTC and 2027-01-01 15:18 UTC.
 
-[Full CSV](data/new-apps-2027-01-01T11-19-43-354256Z.csv)
+[Full CSV](data/new-apps-2027-01-01T15-18-41-305041Z.csv)
 
 | Added (UTC) | App | Developer | Installs (30d) | Summary |
 | :---------- | :-- | :-------- | -------------: | :------ |
-| 2027-01-01 10:52:02 | [com.weberitapps.saymoney](https://flathub.org/apps/com.weberitapps.saymoney) | Weber IT & Apps |  | Finances and receipts - simplified |
+| 2027-01-01 14:31:18 | [io.github.vinsonguo.SmartRSS](https://flathub.org/apps/io.github.vinsonguo.SmartRSS) | Vinson Guo |  | AI RSS Reader, Podcast & Text-to-Speech |
 
 ## Data source
 
